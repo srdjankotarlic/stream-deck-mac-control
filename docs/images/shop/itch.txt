@@ -17,4 +17,4 @@
 <p><strong>Is it a subscription?</strong> No. $7 once.</p>
 <h3>More for your Stream Deck</h3>
 <ul><li><a href="https://srdjankotarlic.itch.io/stream-deck-plugin-pack">Stream Deck Mega Pack</a>: OBS Studio, vMix, Resolume, DaVinci Resolve and ATEM, 1,200 keys for Windows and Mac, $6</li><li><a href="https://srdjankotarlic.itch.io/materials-stream-deck-mac">Stream Deck Mac Toolkit</a>: five Mac plugins with 729 functions, $8</li><li><a href="https://srdjankotarlic.itch.io/werewolf-stream-deck-mac">Stream Deck Werewolf</a>: horror and game night keys, $5</li><li><a href="https://srdjankotarlic.itch.io/kerf-live">Stream Deck Live Icons</a>: 176 icons for OBS, Twitch and VTubers, $4.99</li></ul>
-<p>Desk photographs by Josh Sorenson on Pexels, with the real key artwork placed on the keys. Not affiliated with or endorsed by Apple, Elgato/Corsair, Spotify or the makers of the apps and sites the keys open.</p>
+<p>Desk photographs by Jonatan Balderas Cabañas on Unsplash and Josh Sorenson on Pexels, with the real key artwork placed on the keys. Not affiliated with or endorsed by Apple, Elgato/Corsair, Spotify or the makers of the apps and sites the keys open.</p>

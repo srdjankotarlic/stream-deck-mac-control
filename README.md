@@ -12,7 +12,7 @@ By **[Srdjan Kotarlic](https://github.com/srdjankotarlic)**, live event director
 
 [Website](https://srdjankotarlic.github.io/stream-deck-mac-control/) · [All 127 functions](https://srdjankotarlic.github.io/stream-deck-mac-control/functions.html) · [FAQ](#faq)
 
-![Stream Deck XL on a desk with the Kerf home page: scenes, volume, music, folders, Dark Mode and battery](images/stream-deck-mac-control.jpg)
+![Stream Deck XL on a bright desk running Stream Deck Mac Control: scenes, music, folders, Dark Mode and timers](images/stream-deck-mac-control.jpg)
 
 ![What is inside Stream Deck Mac Control](images/inside.png)
 
@@ -113,4 +113,4 @@ No. $7 once.
 
 ---
 
-Desk photographs by Josh Sorenson on Pexels, with the real key artwork placed on the keys.  This repository holds the website and pictures. The paid files are not open source. Not affiliated with or endorsed by Apple, Elgato/Corsair, Spotify or the makers of the apps and sites the keys open.
+Desk photographs by Jonatan Balderas Cabañas on Unsplash and Josh Sorenson on Pexels, with the real key artwork placed on the keys.  This repository holds the website and pictures. The paid files are not open source. Not affiliated with or endorsed by Apple, Elgato/Corsair, Spotify or the makers of the apps and sites the keys open.
