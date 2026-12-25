@@ -1,0 +1,20 @@
+<p><strong>Stream Deck Mac Control.</strong> Run your whole Mac from your Stream Deck: 127 functions and five finished pages. Install the plugin, choose the profile, and every key already does something. In the Stream Deck app it is called Kerf.</p>
+<p><strong>Scenes.</strong> Press Evening: the volume drops, the Mac goes dark and the screen turns warm. Press it again and your old settings come back. Morning, Focus, Meeting, Showtime and On Air work the same way, and My Scene is yours to fill with apps, a website, a window layout or a Shortcut.</p>
+<p><strong>Home.</strong> Volume, music, folders, Dark Mode, Keep Awake, clock, weather and battery.</p>
+<p><strong>Meet.</strong> Microphone, push to talk, raise hand, share screen, three saved replies and a timer that shows the time left.</p>
+<p><strong>Show.</strong> For people who run events: slides, countdown, blackout, color bars, 1 kHz tone, pink noise, left and right speaker check, and a key that numbers your displays.</p>
+<p><strong>Make.</strong> Copy, paste as plain text, screenshots, text from the screen, color picker, windows left and right, and a saved window layout.</p>
+<p><strong>Mac.</strong> Battery, CPU, memory, disk, network speed and ping on the keys, plus Finder jobs such as Make PDF, To JPEG and a smaller video.</p>
+<h3>In the download</h3>
+<ul><li>The Kerf plugin with 127 functions</li><li>Five ready pages for each Stream Deck size</li><li>126 icons for keys of other plugins</li><li>Setup guide and a searchable list of every function</li></ul>
+<h3>What you need</h3>
+<ul><li>A Mac with macOS 13 or newer. It does not run on Windows.</li><li>Stream Deck app 6.6 or newer</li><li>Any Stream Deck with keys. Pages are ready for XL (32 keys), the 15-key model, Stream Deck +, Neo and Mini.</li></ul>
+<h3>Questions</h3>
+<p><strong>Will it change the profiles I have now?</strong> No. Kerf adds its own profile next to yours, and one key takes you back.</p>
+<p><strong>Can I use single keys on my own pages?</strong> Yes. Drag any function from the list onto any key.</p>
+<p><strong>Which permissions does it need?</strong> macOS asks the first time a key needs one: Accessibility for moving windows, Automation for Finder and Music, Screen Recording for screenshots.</p>
+<p><strong>What was it tested on?</strong> An Apple silicon Mac with macOS 27, Stream Deck 8.0 and a Stream Deck XL. Pages for the other models, Intel Macs, Spotify and the keys for meeting apps were checked in automated tests and not in live use.</p>
+<p><strong>Is it a subscription?</strong> No. $7 once.</p>
+<h3>More for your Stream Deck</h3>
+<ul><li><a href="https://srdjankotarlic.itch.io/stream-deck-plugin-pack">Stream Deck Mega Pack</a>: OBS Studio, vMix, Resolume, DaVinci Resolve and ATEM, 1,200 keys for Windows and Mac, $6</li><li><a href="https://srdjankotarlic.itch.io/materials-stream-deck-mac">Stream Deck Mac Toolkit</a>: five Mac plugins with 729 functions, $8</li><li><a href="https://srdjankotarlic.itch.io/werewolf-stream-deck-mac">Stream Deck Werewolf</a>: horror and game night keys, $5</li><li><a href="https://srdjankotarlic.itch.io/kerf-live">Stream Deck Live Icons</a>: 176 icons for OBS, Twitch and VTubers, $4.99</li></ul>
+<p>Desk photographs by Josh Sorenson on Pexels, with the real key artwork placed on the keys. Not affiliated with or endorsed by Apple, Elgato/Corsair, Spotify or the makers of the apps and sites the keys open.</p>
