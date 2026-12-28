@@ -69,7 +69,7 @@ Live battery, CPU, memory and network, plus PDF, JPEG and smaller video from Fin
 - A setup guide and a searchable list of every function
 
 1. **[GitHub Sponsors, $7](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=702908)**
-2. **[itch.io, $7](https://srdjankotarlic.itch.io/kerf-stream-deck-mac)**
+2. **[itch.io, $7](https://srdjankotarlic.itch.io/kerf-stream-deck-mac?utm_source=github&utm_medium=referral&utm_campaign=mac-control&utm_content=setup)**
 3. **[Gumroad, $7](https://kotagimna.gumroad.com/l/kerf-stream-deck)**
 
 Save the download, unzip it if it is a ZIP, then double-click the `.streamDeckPlugin` file and confirm with Install.
@@ -102,7 +102,7 @@ No. $7 once.
 
 ## More for your Stream Deck
 
-- [Stream Deck Mega Pack](https://github.com/srdjankotarlic/stream-deck-mega-pack): OBS Studio, vMix, Resolume, DaVinci Resolve and ATEM, 1,200 keys for Windows and Mac, $6
+- [Stream Deck Mega Pack](https://github.com/srdjankotarlic/stream-deck-mega-pack) includes nine plugins and five icon packs for $6. The ATEM icons are artwork for your existing controls.
 - [Stream Deck Mac Toolkit](https://github.com/srdjankotarlic/stream-deck-materials): five plugins for Mac with 729 functions, $8
 - [Stream Deck Werewolf](https://github.com/srdjankotarlic/stream-deck-werewolf): horror and game night keys, 111 Mac functions, $5
 - [Stream Deck Live Icons](https://github.com/srdjankotarlic/stream-deck-live-icons): 176 icons for OBS, Twitch and VTubers, $4.99
